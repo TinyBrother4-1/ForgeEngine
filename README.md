@@ -3,6 +3,7 @@
 **View the roadmap by scrolling down!**
 
 **Look at INSTALLATION.md to get instructions if you are lost**
+
 An open-source 3D game engine and editor built with C++ and raylib.
 
 Forge Engine is an independently developed game engine designed to provide an accessible and flexible environment for creating 3D games.

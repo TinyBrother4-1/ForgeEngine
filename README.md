@@ -141,6 +141,8 @@ Additional controls and editor functionality are available through the interface
 
 ## 🗺️ Development Roadmap
 
+<img width="1672" height="941" alt="ForgeEngineRoadmap" src="https://github.com/user-attachments/assets/0a6b99d5-5cfe-40ea-8193-a3d2d6f21519" />
+
 Forge Engine is still in active development. Planned features include:
 
 - Bullet Physics integration.

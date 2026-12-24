@@ -130,7 +130,7 @@ Additional controls and editor functionality are available through the interface
 
 ## 🗺️ Development Roadmap
 
-<img width="1672" height="941" alt="ForgeEngineRoadmap" src="https://github.com/user-attachments/assets/fa74acda-6646-4409-8891-443dfecaa1c9" />
+<img width="1672" height="941" alt="ForgeEngineRoadmap" src="https://github.com/user-attachments/assets/cb27e1d3-e430-450d-b527-af2fd74f7451" />
 
 Forge Engine is actively evolving. Its roadmap outlines planned development stages, upcoming features, and long-term goals.
 
